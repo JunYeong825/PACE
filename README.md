@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/ACCV%202026-Accepted-1b6ac9.svg"></a>
+  <a href="https://openaccess.thecvf.com/content/ACCV2026/html/Jang_Beyond_Single_Sentences_Composed_Image_Retrieval_with_Long-Form_Modification_Texts_ACCV_2026_paper.html"><img src="https://img.shields.io/badge/ACCV%202026-Accepted-1b6ac9.svg"></a>
   <a href="https://junyeong825.github.io/PACE/"><img src="https://img.shields.io/badge/Project-Page-1b6ac9.svg"></a>
   <a href="https://huggingface.co/datasets/JunYeong825/L-CIRR"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-L--CIRR-ffcc00.svg"></a>
 </p>
